@@ -1,0 +1,10 @@
+# Binaries
+/certinfo
+*.exe
+
+# Test artifacts
+*.test
+*.out
+
+# Go build cache (not used here, but never commit it)
+.cache/
